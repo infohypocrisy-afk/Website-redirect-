@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Redirecting...</title>
+    <script>
+        const links = [
+            "https://uc-share.com/s/de0ca5cb4f494?la=en-us",
+            "https://uc-share.com/s/9116e7b0e6d84?la=en-us",
+            "https://uc-share.com/s/82714e6910054?la=en-us",
+            "https://uc-share.com/s/792458eb19814?la=en-us",
+            "https://uc-share.com/s/fc7754d70c244?la=en-us",
+            "https://uc-share.com/s/fd853ce923454?la=en-us",
+            "https://uc-share.com/s/7f4542914d774?la=en-us",
+            "https://uc-share.com/s/03eeea73c0ba4?la=en-us",
+            "https://uc-share.com/s/5feeae7445e74?la=en-us",
+            "https://uc-share.com/s/1d139eafa7dc4?la=en-us",
+            "https://uc-share.com/s/833375efb1244?la=en-us",
+            "https://uc-share.com/s/69bb66e25fb84?la=en-us",
+            "https://uc-share.com/s/04dc6faf5d664?la=en-us",
+            "https://uc-share.com/s/9bc9dfe63af44?la=en-us",
+            "https://uc-share.com/s/7ed9c447cd8a4?la=en-us",
+            "https://uc-share.com/s/bb53ddde105a4?la=en-us",
+            "https://uc-share.com/s/b59c46d5438f4?la=en-us",
+            "https://uc-share.com/s/2ef1e9b1a95b4?la=en-us",
+            "https://uc-share.com/s/a08d118564ad4?la=en-us",
+            "https://uc-share.com/s/6e89ea5bc4e34?la=en-us",
+            "https://uc-share.com/s/7a7b6cf908934?la=en-us",
+            "https://uc-share.com/s/7d6ab0092cb84?la=en-us",
+            "https://uc-share.com/s/6bd5911982144?la=en-us",
+            "https://uc-share.com/s/d9d8bd70d2614?la=en-us",
+            "https://uc-share.com/s/c36b16db64124?la=en-us",
+            "https://uc-share.com/s/f2c804bdb9f34?la=en-us",
+            "https://uc-share.com/s/c18f57ba3b354?la=en-us",
+            "https://uc-share.com/s/ae7a9a93f8bc4?la=en-us",
+            "https://uc-share.com/s/aae250818ca14?la=en-us",
+            "https://uc-share.com/s/faab61fb3eb34?la=en-us",
+            "https://uc-share.com/s/63284aae663a4?la=en-us",
+            "https://uc-share.com/s/a32df543ec854?la=en-us",
+            "https://uc-share.com/s/230e6089745f4?la=en-us",
+            "https://uc-share.com/s/4cf9259bf43d4?la=en-us",
+            "https://uc-share.com/s/8d10fc6038cd4?la=en-us",
+            "https://uc-share.com/s/fd08ad7c05c94?la=en-us",
+            "https://uc-share.com/s/ba74782e06324?la=en-us",
+            "https://uc-share.com/s/7029eefe591a4?la=en-us",
+            "https://uc-share.com/s/41dcdefc72c94?la=en-us",
+            "https://uc-share.com/s/2fe923ca9e564?la=en-us",
+            "https://uc-share.com/s/022ab72337eb4?la=en-us",
+            "https://uc-share.com/s/2ccba3bae10c4?la=en-us",
+            "https://uc-share.com/s/590ede3b5f224?la=en-us",
+            "https://uc-share.com/s/0090d3a5e4864?la=en-us",
+            "https://uc-share.com/s/2cef289c7ae24?la=en-us",
+            "https://uc-share.com/s/a68ed6f40cec4?la=en-us",
+            "https://uc-share.com/s/494158c46a534?la=en-us",
+            "https://uc-share.com/s/715dc16309de4?la=en-us",
+            "https://uc-share.com/s/828e18b5bb154?la=en-us",
+            "https://uc-share.com/s/946a346dd1054?la=en-us",
+            "https://uc-share.com/s/f7421d4d6b1c4?la=en-us",
+            "https://uc-share.com/s/f492dc7ec12d4?la=en-us",
+            "https://uc-share.com/s/20788b4d49e84?la=en-us",
+            "https://uc-share.com/s/dabecf05634c4?la=en-us",
+            "https://uc-share.com/s/7de13427df5e4?la=en-us",
+            "https://uc-share.com/s/610fcd34dbce4?la=en-us",
+            "https://uc-share.com/s/7e03d32794124?la=en-us",
+            "https://uc-share.com/s/e9430a3e75f34?la=en-us",
+            "https://uc-share.com/s/47e24bda0ea54?la=en-us",
+            "https://uc-share.com/s/a07ce59858014?la=en-us",
+            "https://uc-share.com/s/7bc84d171cc04?la=en-us",
+            "https://uc-share.com/s/b0b1e60d145f4?la=en-us",
+            "https://uc-share.com/s/1094356aa2e24?la=en-us",
+            "https://uc-share.com/s/8fac048d5fe14?la=en-us",
+            "https://uc-share.com/s/90541eb84c514?la=en-us",
+            "https://uc-share.com/s/452a9afdc0654?la=en-us",
+            "https://uc-share.com/s/8708254d2a344?la=en-us",
+            "https://uc-share.com/s/614287a09e974?la=en-us",
+            "https://uc-share.com/s/90288374a14c4?la=en-us",
+            "https://uc-share.com/s/e6fef27e45ec4?la=en-us",
+            "https://uc-share.com/s/f222fbcb14204?la=en-us",
+            "https://uc-share.com/s/af0a73528c4b4?la=en-us",
+            "https://uc-share.com/s/257015becaff4?la=en-us",
+            "https://uc-share.com/s/9e1d4ee2d61b4?la=en-us",
+            "https://uc-share.com/s/6f9d668624f24?la=en-us",
+            "https://uc-share.com/s/2fd6b5e8906f4?la=en-us",
+            "https://uc-share.com/s/f32e35ec9db74?la=en-us",
+            "https://uc-share.com/s/471f8428c1564?la=en-us",
+            "https://uc-share.com/s/fb1dd0791f3f4?la=en-us",
+            "https://uc-share.com/s/64fc6366c59b4?la=en-us",
+            "https://uc-share.com/s/2d1e53b4e1874?la=en-us",
+            "https://uc-share.com/s/a21f89db90724?la=en-us",
+            "https://uc-share.com/s/4c1d899e87da4?la=en-us"
+        ];
+
+        let index = parseInt(localStorage.getItem("rotator_idx") || "0", 10);
+        if (isNaN(index) || index >= links.length) {
+            index = 0;
+        }
+        const targetUrl = links[index];
+        localStorage.setItem("rotator_idx", (index + 1) % links.length);
+        window.location.replace(targetUrl);
+    </script>
+</head>
+<body>
+    <p>Redirecting...</p>
+</body>
+</html>
